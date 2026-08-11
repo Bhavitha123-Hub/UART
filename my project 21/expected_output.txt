@@ -1,0 +1,13 @@
+Time=0     TX=1 DATA=A5
+
+Time=20    Reset Released
+
+Time=30    TX Start
+
+Time=40    Start Bit =0
+
+Time=50    Data = A5
+
+Time=60    Stop Bit =1
+
+Transmission Completed Successfully
